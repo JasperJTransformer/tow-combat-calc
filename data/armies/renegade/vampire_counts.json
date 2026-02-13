@@ -1,0 +1,142 @@
+{
+  "faction": "vampire_counts",
+  "faction_name": "Vampire Counts",
+  "faction_rules": ["Necromantic Undead", "The Generals Will"],
+  "units": [
+    {
+      "id": "vampire_counts.skeletons",
+      "name": "Skeleton Warriors",
+      "profile": { "M": 4, "WS": 2, "BS": 2, "S": 3, "T": 3, "W": 1, "I": 2, "A": 1, "Ld": 3 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour", "shield"],
+      "special_rules": [],
+      "faction_rules": ["Necromantic Undead", "The Generals Will"]
+    },
+    {
+      "id": "vampire_counts.zombies",
+      "name": "Zombies",
+      "profile": { "M": 4, "WS": 1, "BS": 0, "S": 3, "T": 3, "W": 1, "I": 1, "A": 1, "Ld": 2 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["hand_weapon"],
+      "special_rules": ["Always Strikes Last"],
+      "faction_rules": ["Necromantic Undead", "The Generals Will"]
+    },
+    {
+      "id": "vampire_counts.ghouls",
+      "name": "Crypt Ghouls",
+      "profile": { "M": 4, "WS": 3, "BS": 0, "S": 3, "T": 4, "W": 1, "I": 3, "A": 2, "Ld": 5 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": [],
+      "special_rules": ["Poisoned Attacks"],
+      "faction_rules": ["Necromantic Undead", "The Generals Will"]
+    },
+    {
+      "id": "vampire_counts.grave_guard",
+      "name": "Grave Guard",
+      "profile": { "M": 4, "WS": 3, "BS": 2, "S": 4, "T": 4, "W": 1, "I": 3, "A": 1, "Ld": 6 },
+      "troop_type": "heavy_infantry",
+      "armour_save": 4,
+      "equipment": ["great_weapon", "heavy_armour"],
+      "special_rules": ["Killing Blow"],
+      "faction_rules": ["Necromantic Undead", "The Generals Will"]
+    },
+    {
+      "id": "vampire_counts.black_knights",
+      "name": "Black Knights",
+      "profile": { "M": 4, "WS": 3, "BS": 2, "S": 4, "T": 4, "W": 1, "I": 3, "A": 1, "Ld": 6 },
+      "troop_type": "cavalry",
+      "armour_save": 3,
+      "equipment": ["lance", "heavy_armour", "shield", "barding"],
+      "special_rules": ["Killing Blow", "Ethereal (Steeds)"],
+      "faction_rules": ["Necromantic Undead", "The Generals Will"],
+      "mount": {
+        "name": "Skeletal Steed",
+        "profile": { "M": 8, "WS": 2, "BS": 0, "S": 3, "T": 3, "W": 1, "I": 2, "A": 1, "Ld": 3 },
+        "special_rules": [],
+        "attacks": 1,
+        "unit_strength_bonus": 1
+      }
+    },
+    {
+      "id": "vampire_counts.blood_knights",
+      "name": "Blood Knights",
+      "profile": { "M": 4, "WS": 5, "BS": 3, "S": 5, "T": 4, "W": 1, "I": 4, "A": 2, "Ld": 7 },
+      "troop_type": "cavalry",
+      "armour_save": 2,
+      "equipment": ["lance", "heavy_armour", "shield", "barding"],
+      "special_rules": ["Frenzy", "Immune to Psychology"],
+      "faction_rules": ["Necromantic Undead"],
+      "mount": {
+        "name": "Nightmare",
+        "profile": { "M": 8, "WS": 3, "BS": 0, "S": 4, "T": 4, "W": 1, "I": 2, "A": 1, "Ld": 5 },
+        "special_rules": [],
+        "attacks": 1,
+        "unit_strength_bonus": 1
+      }
+    },
+    {
+      "id": "vampire_counts.crypt_horrors",
+      "name": "Crypt Horrors",
+      "profile": { "M": 6, "WS": 3, "BS": 0, "S": 4, "T": 5, "W": 3, "I": 2, "A": 3, "Ld": 6 },
+      "troop_type": "monstrous_infantry",
+      "armour_save": null,
+      "equipment": [],
+      "special_rules": ["Poisoned Attacks", "Regeneration (5+)", "Fear"],
+      "faction_rules": ["Necromantic Undead", "The Generals Will"]
+    },
+    {
+      "id": "vampire_counts.vargheists",
+      "name": "Vargheists",
+      "profile": { "M": 6, "WS": 4, "BS": 0, "S": 5, "T": 4, "W": 3, "I": 4, "A": 3, "Ld": 6 },
+      "troop_type": "monstrous_infantry",
+      "armour_save": null,
+      "equipment": [],
+      "special_rules": ["Fly", "Frenzy", "Fear"],
+      "faction_rules": ["Necromantic Undead"]
+    },
+    {
+      "id": "vampire_counts.terrorgheist",
+      "name": "Terrorgheist",
+      "profile": { "M": 6, "WS": 3, "BS": 0, "S": 5, "T": 6, "W": 6, "I": 2, "A": 4, "Ld": 4 },
+      "troop_type": "monster",
+      "armour_save": null,
+      "equipment": [],
+      "special_rules": ["Fly", "Terror", "Regeneration (6+)", "Death Shriek"],
+      "faction_rules": ["Necromantic Undead"],
+      "unit_strength": 6
+    },
+    {
+      "id": "vampire_counts.vampire_lord",
+      "name": "Vampire Lord",
+      "profile": { "M": 6, "WS": 7, "BS": 5, "S": 5, "T": 5, "W": 3, "I": 7, "A": 4, "Ld": 8 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["hand_weapon"],
+      "special_rules": ["Fear", "Regeneration (5+)", "Vampiric"],
+      "faction_rules": ["Necromantic Undead"]
+    },
+    {
+      "id": "vampire_counts.vampire",
+      "name": "Vampire",
+      "profile": { "M": 6, "WS": 6, "BS": 4, "S": 5, "T": 4, "W": 2, "I": 6, "A": 3, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["hand_weapon"],
+      "special_rules": ["Fear", "Regeneration (6+)", "Vampiric"],
+      "faction_rules": ["Necromantic Undead"]
+    },
+    {
+      "id": "vampire_counts.necromancer",
+      "name": "Necromancer",
+      "profile": { "M": 4, "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 2, "I": 3, "A": 1, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["hand_weapon"],
+      "special_rules": ["Wizard (Level 1-2)"],
+      "faction_rules": []
+    }
+  ]
+}

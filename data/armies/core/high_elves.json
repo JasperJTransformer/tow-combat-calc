@@ -1,0 +1,96 @@
+{
+  "faction": "high_elves",
+  "faction_name": "High Elf Realms",
+  "faction_rules": ["Elven Reflexes", "Valour of Ages"],
+  "units": [
+    {
+      "id": "high_elves.spearmen",
+      "name": "Spearmen",
+      "profile": { "M": 5, "WS": 4, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 8 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["spear", "light_armour", "shield"],
+      "special_rules": ["Fight in Extra Ranks"],
+      "faction_rules": ["Elven Reflexes", "Valour of Ages"]
+    },
+    {
+      "id": "high_elves.swordmasters",
+      "name": "Swordmasters of Hoeth",
+      "profile": { "M": 5, "WS": 6, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 6, "A": 2, "Ld": 8 },
+      "troop_type": "heavy_infantry",
+      "armour_save": 5,
+      "equipment": ["great_weapon", "ithilmar_armour"],
+      "special_rules": ["Cleaving Blow", "Deflect Shots"],
+      "faction_rules": ["Elven Reflexes", "Valour of Ages"]
+    },
+    {
+      "id": "high_elves.phoenix_guard",
+      "name": "Phoenix Guard",
+      "profile": { "M": 5, "WS": 5, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 6, "A": 1, "Ld": 9 },
+      "troop_type": "heavy_infantry",
+      "armour_save": 4,
+      "ward_save": 4,
+      "equipment": ["halberd", "heavy_armour"],
+      "special_rules": ["Fear", "Cause Fear"],
+      "faction_rules": ["Elven Reflexes", "Valour of Ages"]
+    },
+    {
+      "id": "high_elves.white_lions",
+      "name": "White Lions of Chrace",
+      "profile": { "M": 5, "WS": 5, "BS": 4, "S": 4, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 8 },
+      "troop_type": "heavy_infantry",
+      "armour_save": 5,
+      "equipment": ["great_weapon", "lion_cloak"],
+      "special_rules": ["Stubborn", "Forest Strider"],
+      "faction_rules": ["Elven Reflexes", "Valour of Ages"]
+    },
+    {
+      "id": "high_elves.silver_helms",
+      "name": "Silver Helms",
+      "profile": { "M": 5, "WS": 4, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 8 },
+      "troop_type": "cavalry",
+      "armour_save": 3,
+      "equipment": ["lance", "heavy_armour", "shield", "barding"],
+      "special_rules": [],
+      "faction_rules": ["Elven Reflexes", "Valour of Ages"]
+    },
+    {
+      "id": "high_elves.dragon_princes",
+      "name": "Dragon Princes of Caledor",
+      "profile": { "M": 5, "WS": 5, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 6, "A": 2, "Ld": 9 },
+      "troop_type": "cavalry",
+      "armour_save": 2,
+      "equipment": ["lance", "dragon_armour", "shield", "barding"],
+      "special_rules": ["Immune to Psychology (Fire)"],
+      "faction_rules": ["Elven Reflexes", "Valour of Ages"]
+    },
+    {
+      "id": "high_elves.prince",
+      "name": "High Elf Prince",
+      "profile": { "M": 5, "WS": 7, "BS": 6, "S": 4, "T": 3, "W": 3, "I": 8, "A": 4, "Ld": 10 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour"],
+      "special_rules": [],
+      "faction_rules": ["Elven Reflexes", "Valour of Ages"]
+    },
+    {
+      "id": "high_elves.prince_dragon",
+      "name": "High Elf Prince on Star Dragon",
+      "profile": { "M": 5, "WS": 7, "BS": 6, "S": 4, "T": 3, "W": 3, "I": 8, "A": 4, "Ld": 10 },
+      "troop_type": "monster",
+      "armour_save": 4,
+      "equipment": ["hand_weapon", "dragon_armour", "shield"],
+      "special_rules": [],
+      "faction_rules": ["Elven Reflexes", "Valour of Ages"],
+      "mount": {
+        "name": "Star Dragon",
+        "profile": { "M": 6, "WS": 7, "BS": 0, "S": 7, "T": 7, "W": 7, "I": 2, "A": 6, "Ld": 9 },
+        "special_rules": ["Fly", "Terror", "Scaly Skin (3+)", "Breath Weapon (S4)"],
+        "attacks": 6,
+        "unit_strength_bonus": 6
+      },
+      "unit_strength": 9
+    }
+  ]
+}

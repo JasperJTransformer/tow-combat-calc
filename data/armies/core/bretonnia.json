@@ -1,0 +1,102 @@
+{
+  "faction": "bretonnia",
+  "faction_name": "Kingdom of Bretonnia",
+  "faction_rules": ["The Blessing of the Lady", "Lance Formation"],
+  "units": [
+    {
+      "id": "bretonnia.men_at_arms",
+      "name": "Men-at-Arms",
+      "profile": { "M": 4, "WS": 2, "BS": 2, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 5 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour", "shield"],
+      "special_rules": []
+    },
+    {
+      "id": "bretonnia.peasant_bowmen",
+      "name": "Peasant Bowmen",
+      "profile": { "M": 4, "WS": 2, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 5 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["longbow", "hand_weapon"],
+      "special_rules": ["Skirmishers"]
+    },
+    {
+      "id": "bretonnia.knights_errant",
+      "name": "Knights Errant",
+      "profile": { "M": 4, "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 7 },
+      "troop_type": "cavalry",
+      "armour_save": 2,
+      "equipment": ["lance", "heavy_armour", "shield", "barding"],
+      "special_rules": ["Impetuous"],
+      "faction_rules": ["The Blessing of the Lady", "Lance Formation"]
+    },
+    {
+      "id": "bretonnia.knights_of_the_realm",
+      "name": "Knights of the Realm",
+      "profile": { "M": 4, "WS": 4, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 8 },
+      "troop_type": "cavalry",
+      "armour_save": 2,
+      "equipment": ["lance", "heavy_armour", "shield", "barding"],
+      "special_rules": [],
+      "faction_rules": ["The Blessing of the Lady", "Lance Formation"]
+    },
+    {
+      "id": "bretonnia.questing_knights",
+      "name": "Questing Knights",
+      "profile": { "M": 4, "WS": 4, "BS": 3, "S": 4, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 8 },
+      "troop_type": "cavalry",
+      "armour_save": 2,
+      "equipment": ["great_weapon", "heavy_armour", "barding"],
+      "special_rules": [],
+      "faction_rules": ["The Blessing of the Lady"]
+    },
+    {
+      "id": "bretonnia.grail_knights",
+      "name": "Grail Knights",
+      "profile": { "M": 4, "WS": 5, "BS": 3, "S": 4, "T": 3, "W": 1, "I": 5, "A": 2, "Ld": 8 },
+      "troop_type": "cavalry",
+      "armour_save": 2,
+      "equipment": ["lance", "heavy_armour", "shield", "barding"],
+      "special_rules": ["Immune to Psychology"],
+      "faction_rules": ["The Blessing of the Lady", "Lance Formation"]
+    },
+    {
+      "id": "bretonnia.pegasus_knights",
+      "name": "Pegasus Knights",
+      "profile": { "M": 4, "WS": 4, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 8 },
+      "troop_type": "cavalry",
+      "armour_save": 3,
+      "equipment": ["lance", "heavy_armour", "shield"],
+      "special_rules": ["Fly"],
+      "faction_rules": ["The Blessing of the Lady"],
+      "mount": {
+        "name": "Pegasus",
+        "profile": { "M": 8, "WS": 3, "BS": 0, "S": 4, "T": 4, "W": 2, "I": 4, "A": 2, "Ld": 6 },
+        "special_rules": ["Fly"],
+        "attacks": 2,
+        "unit_strength_bonus": 1
+      }
+    },
+    {
+      "id": "bretonnia.lord",
+      "name": "Bretonnian Lord",
+      "profile": { "M": 4, "WS": 6, "BS": 3, "S": 4, "T": 4, "W": 3, "I": 6, "A": 4, "Ld": 9 },
+      "troop_type": "infantry",
+      "armour_save": 4,
+      "equipment": ["hand_weapon", "heavy_armour"],
+      "special_rules": [],
+      "faction_rules": ["The Blessing of the Lady"]
+    },
+    {
+      "id": "bretonnia.paladin",
+      "name": "Paladin",
+      "profile": { "M": 4, "WS": 5, "BS": 3, "S": 4, "T": 4, "W": 2, "I": 5, "A": 3, "Ld": 8 },
+      "troop_type": "infantry",
+      "armour_save": 4,
+      "equipment": ["hand_weapon", "heavy_armour"],
+      "special_rules": [],
+      "faction_rules": ["The Blessing of the Lady"]
+    }
+  ]
+}

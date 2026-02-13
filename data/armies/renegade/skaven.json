@@ -1,0 +1,117 @@
+{
+  "faction": "skaven",
+  "faction_name": "Skaven",
+  "faction_rules": ["Strength in Numbers", "Scurry Away"],
+  "units": [
+    {
+      "id": "skaven.clanrats",
+      "name": "Clanrats",
+      "profile": { "M": 5, "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 4, "A": 1, "Ld": 5 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour", "shield"],
+      "special_rules": ["Regiment"],
+      "faction_rules": ["Strength in Numbers", "Scurry Away"]
+    },
+    {
+      "id": "skaven.stormvermin",
+      "name": "Stormvermin",
+      "profile": { "M": 5, "WS": 4, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 6 },
+      "troop_type": "infantry",
+      "armour_save": 4,
+      "equipment": ["halberd", "heavy_armour"],
+      "special_rules": ["Regiment"],
+      "faction_rules": ["Strength in Numbers", "Scurry Away"]
+    },
+    {
+      "id": "skaven.plague_monks",
+      "name": "Plague Monks",
+      "profile": { "M": 5, "WS": 3, "BS": 3, "S": 3, "T": 4, "W": 1, "I": 3, "A": 1, "Ld": 5 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["two_hand_weapons"],
+      "special_rules": ["Frenzy"],
+      "faction_rules": ["Strength in Numbers", "Scurry Away"]
+    },
+    {
+      "id": "skaven.night_runners",
+      "name": "Night Runners",
+      "profile": { "M": 6, "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 5 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["two_hand_weapons", "slings"],
+      "special_rules": ["Skirmishers", "Scouts"],
+      "faction_rules": ["Strength in Numbers", "Scurry Away"]
+    },
+    {
+      "id": "skaven.gutter_runners",
+      "name": "Gutter Runners",
+      "profile": { "M": 6, "WS": 4, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 6 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["two_hand_weapons", "throwing_stars"],
+      "special_rules": ["Skirmishers", "Scouts", "Poisoned Attacks"],
+      "faction_rules": ["Strength in Numbers", "Scurry Away"]
+    },
+    {
+      "id": "skaven.rat_ogres",
+      "name": "Rat Ogres",
+      "profile": { "M": 6, "WS": 3, "BS": 0, "S": 5, "T": 4, "W": 3, "I": 4, "A": 3, "Ld": 5 },
+      "troop_type": "monstrous_infantry",
+      "armour_save": null,
+      "equipment": [],
+      "special_rules": ["Fear"],
+      "faction_rules": []
+    },
+    {
+      "id": "skaven.hell_pit_abomination",
+      "name": "Hell Pit Abomination",
+      "profile": { "M": 10, "WS": 3, "BS": 0, "S": 6, "T": 6, "W": 6, "I": 4, "A": 7, "Ld": 8 },
+      "troop_type": "monster",
+      "armour_save": 4,
+      "equipment": [],
+      "special_rules": ["Terror", "Regeneration (4+)", "Impact Hits (D3+1)", "Too Horrible to Die"],
+      "unit_strength": 6
+    },
+    {
+      "id": "skaven.doomwheel",
+      "name": "Doomwheel",
+      "profile": { "M": 10, "WS": 3, "BS": 3, "S": 5, "T": 6, "W": 5, "I": 4, "A": 4, "Ld": 7 },
+      "troop_type": "chariot",
+      "armour_save": 4,
+      "equipment": [],
+      "special_rules": ["Terror", "Impact Hits (D6+1)", "Warp Lightning"],
+      "unit_strength": 5
+    },
+    {
+      "id": "skaven.warlord",
+      "name": "Skaven Warlord",
+      "profile": { "M": 5, "WS": 6, "BS": 4, "S": 4, "T": 4, "W": 3, "I": 7, "A": 4, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour"],
+      "special_rules": [],
+      "faction_rules": ["Scurry Away"]
+    },
+    {
+      "id": "skaven.chieftain",
+      "name": "Skaven Chieftain",
+      "profile": { "M": 5, "WS": 5, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 6, "A": 3, "Ld": 6 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour"],
+      "special_rules": [],
+      "faction_rules": ["Scurry Away"]
+    },
+    {
+      "id": "skaven.grey_seer",
+      "name": "Grey Seer",
+      "profile": { "M": 5, "WS": 3, "BS": 3, "S": 3, "T": 4, "W": 3, "I": 5, "A": 1, "Ld": 6 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": [],
+      "special_rules": ["Wizard (Level 4)"],
+      "faction_rules": ["Scurry Away"]
+    }
+  ]
+}

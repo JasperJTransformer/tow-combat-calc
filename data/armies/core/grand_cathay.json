@@ -1,0 +1,87 @@
+{
+  "faction": "grand_cathay",
+  "faction_name": "Grand Cathay",
+  "faction_rules": ["Harmony", "The Great Bastion"],
+  "units": [
+    {
+      "id": "grand_cathay.peasant_long_spearmen",
+      "name": "Peasant Long Spearmen",
+      "profile": { "M": 4, "WS": 2, "BS": 2, "S": 3, "T": 3, "W": 1, "I": 2, "A": 1, "Ld": 5 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["spear", "light_armour", "shield"],
+      "special_rules": ["Fight in Extra Ranks"],
+      "faction_rules": ["Harmony"]
+    },
+    {
+      "id": "grand_cathay.jade_warriors",
+      "name": "Jade Warriors",
+      "profile": { "M": 4, "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 7 },
+      "troop_type": "heavy_infantry",
+      "armour_save": 4,
+      "equipment": ["hand_weapon", "heavy_armour", "shield"],
+      "special_rules": [],
+      "faction_rules": ["Harmony"]
+    },
+    {
+      "id": "grand_cathay.celestial_dragon_guard",
+      "name": "Celestial Dragon Guard",
+      "profile": { "M": 4, "WS": 4, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 8 },
+      "troop_type": "heavy_infantry",
+      "armour_save": 3,
+      "equipment": ["halberd", "heavy_armour"],
+      "special_rules": ["Stubborn"],
+      "faction_rules": ["Harmony"]
+    },
+    {
+      "id": "grand_cathay.iron_hail_gunners",
+      "name": "Iron Hail Gunners",
+      "profile": { "M": 4, "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["repeater_handgun", "light_armour"],
+      "special_rules": [],
+      "faction_rules": ["Harmony"]
+    },
+    {
+      "id": "grand_cathay.crane_gunners",
+      "name": "Crane Gunners",
+      "profile": { "M": 4, "WS": 3, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["crane_gun", "light_armour"],
+      "special_rules": [],
+      "faction_rules": ["Harmony"]
+    },
+    {
+      "id": "grand_cathay.jade_warrior_crossbowmen",
+      "name": "Jade Warrior Crossbowmen",
+      "profile": { "M": 4, "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["crossbow", "hand_weapon", "light_armour"],
+      "special_rules": [],
+      "faction_rules": ["Harmony"]
+    },
+    {
+      "id": "grand_cathay.terracotta_sentinel",
+      "name": "Terracotta Sentinel",
+      "profile": { "M": 6, "WS": 3, "BS": 0, "S": 6, "T": 6, "W": 6, "I": 1, "A": 4, "Ld": 10 },
+      "troop_type": "monster",
+      "armour_save": 3,
+      "equipment": [],
+      "special_rules": ["Terror", "Unbreakable", "Construct"],
+      "unit_strength": 6
+    },
+    {
+      "id": "grand_cathay.dragon_lord",
+      "name": "Dragon-Blooded Shugengan Lord",
+      "profile": { "M": 4, "WS": 5, "BS": 3, "S": 4, "T": 4, "W": 3, "I": 5, "A": 4, "Ld": 9 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour"],
+      "special_rules": ["Wizard (Level 3-4)"],
+      "faction_rules": ["Harmony"]
+    }
+  ]
+}

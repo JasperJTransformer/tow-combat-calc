@@ -1,0 +1,146 @@
+{
+  "faction": "daemons_of_chaos",
+  "faction_name": "Daemons of Chaos",
+  "faction_rules": ["Daemonic", "Unstable"],
+  "units": [
+    {
+      "id": "daemons_of_chaos.bloodletters",
+      "name": "Bloodletters of Khorne",
+      "profile": { "M": 4, "WS": 5, "BS": 0, "S": 4, "T": 3, "W": 1, "I": 4, "A": 1, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "ward_save": 5,
+      "equipment": ["hellblade"],
+      "special_rules": ["Killing Blow", "Hatred"],
+      "faction_rules": ["Daemonic", "Unstable"]
+    },
+    {
+      "id": "daemons_of_chaos.bloodcrushers",
+      "name": "Bloodcrushers of Khorne",
+      "profile": { "M": 4, "WS": 5, "BS": 0, "S": 4, "T": 3, "W": 1, "I": 4, "A": 1, "Ld": 7 },
+      "troop_type": "monstrous_cavalry",
+      "armour_save": 4,
+      "ward_save": 5,
+      "equipment": ["hellblade"],
+      "special_rules": ["Killing Blow", "Hatred", "Fear"],
+      "faction_rules": ["Daemonic", "Unstable"],
+      "mount": {
+        "name": "Juggernaut",
+        "profile": { "M": 7, "WS": 4, "BS": 0, "S": 5, "T": 4, "W": 3, "I": 2, "A": 3, "Ld": 7 },
+        "special_rules": ["Fear"],
+        "attacks": 3,
+        "unit_strength_bonus": 3
+      }
+    },
+    {
+      "id": "daemons_of_chaos.daemonettes",
+      "name": "Daemonettes of Slaanesh",
+      "profile": { "M": 5, "WS": 4, "BS": 0, "S": 3, "T": 3, "W": 1, "I": 5, "A": 2, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "ward_save": 5,
+      "equipment": ["piercing_claws"],
+      "special_rules": ["Armour Bane (1)"],
+      "faction_rules": ["Daemonic", "Unstable"]
+    },
+    {
+      "id": "daemons_of_chaos.seekers",
+      "name": "Seekers of Slaanesh",
+      "profile": { "M": 5, "WS": 4, "BS": 0, "S": 3, "T": 3, "W": 1, "I": 5, "A": 2, "Ld": 7 },
+      "troop_type": "cavalry",
+      "armour_save": null,
+      "ward_save": 5,
+      "equipment": ["piercing_claws"],
+      "special_rules": ["Armour Bane (1)", "Fast Cavalry"],
+      "faction_rules": ["Daemonic", "Unstable"],
+      "mount": {
+        "name": "Steed of Slaanesh",
+        "profile": { "M": 10, "WS": 3, "BS": 0, "S": 3, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 7 },
+        "special_rules": [],
+        "attacks": 1,
+        "unit_strength_bonus": 1
+      }
+    },
+    {
+      "id": "daemons_of_chaos.plaguebearers",
+      "name": "Plaguebearers of Nurgle",
+      "profile": { "M": 4, "WS": 3, "BS": 0, "S": 4, "T": 4, "W": 1, "I": 2, "A": 1, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "ward_save": 5,
+      "equipment": ["plaguesword"],
+      "special_rules": ["Poisoned Attacks", "Regeneration (5+)"],
+      "faction_rules": ["Daemonic", "Unstable"]
+    },
+    {
+      "id": "daemons_of_chaos.pink_horrors",
+      "name": "Pink Horrors of Tzeentch",
+      "profile": { "M": 4, "WS": 2, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "ward_save": 5,
+      "equipment": [],
+      "special_rules": ["Wizard (Level 1)"],
+      "faction_rules": ["Daemonic", "Unstable"]
+    },
+    {
+      "id": "daemons_of_chaos.flesh_hounds",
+      "name": "Flesh Hounds of Khorne",
+      "profile": { "M": 8, "WS": 4, "BS": 0, "S": 4, "T": 4, "W": 2, "I": 4, "A": 2, "Ld": 7 },
+      "troop_type": "war_beast",
+      "armour_save": null,
+      "ward_save": 5,
+      "equipment": [],
+      "special_rules": ["Magic Resistance (3)"],
+      "faction_rules": ["Daemonic", "Unstable"]
+    },
+    {
+      "id": "daemons_of_chaos.bloodthirster",
+      "name": "Bloodthirster",
+      "profile": { "M": 6, "WS": 9, "BS": 0, "S": 7, "T": 6, "W": 6, "I": 6, "A": 6, "Ld": 9 },
+      "troop_type": "monster",
+      "armour_save": 4,
+      "ward_save": 5,
+      "equipment": ["hellblade", "great_weapon"],
+      "special_rules": ["Fly", "Terror", "Killing Blow", "Flaming Attacks"],
+      "faction_rules": ["Daemonic", "Unstable"],
+      "unit_strength": 6
+    },
+    {
+      "id": "daemons_of_chaos.keeper_of_secrets",
+      "name": "Keeper of Secrets",
+      "profile": { "M": 8, "WS": 8, "BS": 0, "S": 6, "T": 5, "W": 5, "I": 9, "A": 5, "Ld": 9 },
+      "troop_type": "monster",
+      "armour_save": null,
+      "ward_save": 5,
+      "equipment": ["piercing_claws"],
+      "special_rules": ["Terror", "Always Strikes First", "Armour Bane (2)"],
+      "faction_rules": ["Daemonic", "Unstable"],
+      "unit_strength": 5
+    },
+    {
+      "id": "daemons_of_chaos.great_unclean_one",
+      "name": "Great Unclean One",
+      "profile": { "M": 4, "WS": 5, "BS": 3, "S": 6, "T": 7, "W": 7, "I": 2, "A": 5, "Ld": 9 },
+      "troop_type": "monster",
+      "armour_save": null,
+      "ward_save": 5,
+      "equipment": [],
+      "special_rules": ["Terror", "Poisoned Attacks", "Regeneration (4+)"],
+      "faction_rules": ["Daemonic", "Unstable"],
+      "unit_strength": 7
+    },
+    {
+      "id": "daemons_of_chaos.lord_of_change",
+      "name": "Lord of Change",
+      "profile": { "M": 6, "WS": 6, "BS": 0, "S": 6, "T": 6, "W": 6, "I": 6, "A": 4, "Ld": 9 },
+      "troop_type": "monster",
+      "armour_save": null,
+      "ward_save": 4,
+      "equipment": [],
+      "special_rules": ["Fly", "Terror", "Wizard (Level 4)"],
+      "faction_rules": ["Daemonic", "Unstable"],
+      "unit_strength": 6
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "faction": "wood_elves",
+  "faction_name": "Wood Elf Realms",
+  "faction_rules": ["Forest Stalker", "Elven Reflexes"],
+  "units": [
+    {
+      "id": "wood_elves.glade_guard",
+      "name": "Glade Guard",
+      "profile": { "M": 5, "WS": 4, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 8 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["longbow", "hand_weapon"],
+      "special_rules": [],
+      "faction_rules": ["Forest Stalker", "Elven Reflexes"]
+    },
+    {
+      "id": "wood_elves.eternal_guard",
+      "name": "Eternal Guard",
+      "profile": { "M": 5, "WS": 5, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 9 },
+      "troop_type": "heavy_infantry",
+      "armour_save": 5,
+      "equipment": ["spear", "shield", "light_armour"],
+      "special_rules": ["Stubborn"],
+      "faction_rules": ["Forest Stalker", "Elven Reflexes"]
+    },
+    {
+      "id": "wood_elves.wardancers",
+      "name": "Wardancers",
+      "profile": { "M": 5, "WS": 6, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 6, "A": 2, "Ld": 8 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "ward_save": 6,
+      "equipment": ["two_hand_weapons"],
+      "special_rules": ["Skirmishers", "Immune to Psychology", "Dances"],
+      "faction_rules": ["Forest Stalker", "Elven Reflexes"]
+    },
+    {
+      "id": "wood_elves.wild_riders",
+      "name": "Wild Riders",
+      "profile": { "M": 5, "WS": 5, "BS": 4, "S": 4, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 9 },
+      "troop_type": "cavalry",
+      "armour_save": 5,
+      "equipment": ["spear", "light_armour"],
+      "special_rules": ["Frenzy", "Fast Cavalry"],
+      "faction_rules": ["Forest Stalker", "Elven Reflexes"],
+      "mount": {
+        "name": "Elven Steed",
+        "profile": { "M": 9, "WS": 3, "BS": 0, "S": 3, "T": 3, "W": 1, "I": 4, "A": 1, "Ld": 5 },
+        "special_rules": [],
+        "attacks": 1,
+        "unit_strength_bonus": 1
+      }
+    },
+    {
+      "id": "wood_elves.glade_riders",
+      "name": "Glade Riders",
+      "profile": { "M": 5, "WS": 4, "BS": 4, "S": 3, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 8 },
+      "troop_type": "cavalry",
+      "armour_save": null,
+      "equipment": ["spear", "longbow"],
+      "special_rules": ["Fast Cavalry", "Ambushers"],
+      "faction_rules": ["Forest Stalker", "Elven Reflexes"]
+    },
+    {
+      "id": "wood_elves.waywatchers",
+      "name": "Waywatchers",
+      "profile": { "M": 5, "WS": 5, "BS": 5, "S": 3, "T": 3, "W": 1, "I": 5, "A": 1, "Ld": 8 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["longbow", "two_hand_weapons"],
+      "special_rules": ["Scouts", "Skirmishers", "Killing Blow (Shooting)"],
+      "faction_rules": ["Forest Stalker", "Elven Reflexes"]
+    },
+    {
+      "id": "wood_elves.treekin",
+      "name": "Treekin",
+      "profile": { "M": 5, "WS": 4, "BS": 1, "S": 5, "T": 5, "W": 3, "I": 3, "A": 3, "Ld": 8 },
+      "troop_type": "monstrous_infantry",
+      "armour_save": 4,
+      "equipment": [],
+      "special_rules": ["Fear", "Flammable", "Forest Spirit"],
+      "faction_rules": ["Forest Stalker"]
+    },
+    {
+      "id": "wood_elves.treeman",
+      "name": "Treeman",
+      "profile": { "M": 5, "WS": 6, "BS": 1, "S": 6, "T": 6, "W": 6, "I": 2, "A": 5, "Ld": 9 },
+      "troop_type": "monster",
+      "armour_save": 3,
+      "equipment": [],
+      "special_rules": ["Terror", "Stubborn", "Flammable", "Forest Spirit", "Tree Whack"],
+      "unit_strength": 6
+    },
+    {
+      "id": "wood_elves.highborn",
+      "name": "Wood Elf Highborn",
+      "profile": { "M": 5, "WS": 7, "BS": 7, "S": 4, "T": 3, "W": 3, "I": 8, "A": 4, "Ld": 10 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour"],
+      "special_rules": [],
+      "faction_rules": ["Forest Stalker", "Elven Reflexes"]
+    },
+    {
+      "id": "wood_elves.noble",
+      "name": "Wood Elf Noble",
+      "profile": { "M": 5, "WS": 6, "BS": 6, "S": 4, "T": 3, "W": 2, "I": 7, "A": 3, "Ld": 9 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour"],
+      "special_rules": [],
+      "faction_rules": ["Forest Stalker", "Elven Reflexes"]
+    }
+  ]
+}

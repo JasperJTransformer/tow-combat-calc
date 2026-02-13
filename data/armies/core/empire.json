@@ -1,0 +1,95 @@
+{
+  "faction": "empire",
+  "faction_name": "Empire of Man",
+  "faction_rules": [],
+  "units": [
+    {
+      "id": "empire.state_troops",
+      "name": "State Troops",
+      "profile": { "M": 4, "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour", "shield"],
+      "special_rules": []
+    },
+    {
+      "id": "empire.halberdiers",
+      "name": "Halberdiers",
+      "profile": { "M": 4, "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["halberd", "light_armour"],
+      "special_rules": []
+    },
+    {
+      "id": "empire.greatswords",
+      "name": "Greatswords",
+      "profile": { "M": 4, "WS": 4, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 8 },
+      "troop_type": "heavy_infantry",
+      "armour_save": 4,
+      "equipment": ["great_weapon", "heavy_armour"],
+      "special_rules": ["Stubborn"]
+    },
+    {
+      "id": "empire.knights",
+      "name": "Empire Knights",
+      "profile": { "M": 4, "WS": 4, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 8 },
+      "troop_type": "cavalry",
+      "armour_save": 2,
+      "equipment": ["lance", "heavy_armour", "shield", "barding"],
+      "special_rules": []
+    },
+    {
+      "id": "empire.reiksguard",
+      "name": "Reiksguard Knights",
+      "profile": { "M": 4, "WS": 4, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 8 },
+      "troop_type": "cavalry",
+      "armour_save": 1,
+      "equipment": ["lance", "full_plate_armour", "shield", "barding"],
+      "special_rules": ["Stubborn"]
+    },
+    {
+      "id": "empire.demigryph_knights",
+      "name": "Demigryph Knights",
+      "profile": { "M": 4, "WS": 4, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 8 },
+      "troop_type": "monstrous_cavalry",
+      "armour_save": 1,
+      "equipment": ["lance", "full_plate_armour", "shield"],
+      "special_rules": ["Fear"],
+      "mount": {
+        "name": "Demigryph",
+        "profile": { "M": 8, "WS": 4, "BS": 0, "S": 5, "T": 4, "W": 3, "I": 3, "A": 3, "Ld": 5 },
+        "special_rules": ["Fear", "Armoured Hide (5+)"],
+        "attacks": 3,
+        "unit_strength_bonus": 3
+      }
+    },
+    {
+      "id": "empire.handgunners",
+      "name": "Handgunners",
+      "profile": { "M": 4, "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 3, "A": 1, "Ld": 7 },
+      "troop_type": "infantry",
+      "armour_save": null,
+      "equipment": ["handgun"],
+      "special_rules": []
+    },
+    {
+      "id": "empire.general",
+      "name": "Empire General",
+      "profile": { "M": 4, "WS": 6, "BS": 5, "S": 4, "T": 4, "W": 3, "I": 5, "A": 4, "Ld": 9 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour"],
+      "special_rules": []
+    },
+    {
+      "id": "empire.captain",
+      "name": "Empire Captain",
+      "profile": { "M": 4, "WS": 5, "BS": 5, "S": 4, "T": 4, "W": 2, "I": 5, "A": 3, "Ld": 8 },
+      "troop_type": "infantry",
+      "armour_save": 5,
+      "equipment": ["hand_weapon", "light_armour"],
+      "special_rules": []
+    }
+  ]
+}
