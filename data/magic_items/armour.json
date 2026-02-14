@@ -1,0 +1,125 @@
+{
+  "category": "magic_armour",
+  "items": [
+    {
+      "id": "armour_of_destiny",
+      "name": "Armour of Destiny",
+      "points": 50,
+      "effects": [
+        { "type": "armour_save", "value": 4 },
+        { "type": "ward_save", "value": 4 }
+      ],
+      "description": "4+ armour save, 4+ ward save"
+    },
+    {
+      "id": "tricksters_helm",
+      "name": "Trickster's Helm",
+      "points": 40,
+      "effects": [
+        { "type": "armour_save_bonus", "value": 1 },
+        { "type": "reroll_enemy_wounds", "value": true }
+      ],
+      "description": "+1 armour save, enemy must reroll successful wounds"
+    },
+    {
+      "id": "armour_of_silvered_steel",
+      "name": "Armour of Silvered Steel",
+      "points": 40,
+      "effects": [
+        { "type": "armour_save", "value": 2 }
+      ],
+      "description": "2+ armour save, cannot be improved"
+    },
+    {
+      "id": "armour_of_fortune",
+      "name": "Armour of Fortune",
+      "points": 35,
+      "effects": [
+        { "type": "armour_save", "value": 5 },
+        { "type": "ward_save", "value": 5 }
+      ],
+      "description": "5+ armour save, 5+ ward save"
+    },
+    {
+      "id": "helm_of_discord",
+      "name": "Helm of Discord",
+      "points": 30,
+      "effects": [
+        { "type": "armour_save_bonus", "value": 1 },
+        { "type": "stupidity_on_enemy", "value": true }
+      ],
+      "description": "+1 save, enemy in base contact tests for Stupidity"
+    },
+    {
+      "id": "glittering_scales",
+      "name": "Glittering Scales",
+      "points": 35,
+      "effects": [
+        { "type": "armour_save", "value": 5 },
+        { "type": "enemy_ws_penalty", "value": 1 }
+      ],
+      "description": "5+ armour save, -1 WS to enemies in base contact"
+    },
+    {
+      "id": "shield_of_ptolos",
+      "name": "Shield of Ptolos",
+      "points": 25,
+      "effects": [
+        { "type": "armour_save_bonus", "value": 2 },
+        { "type": "shield", "value": true }
+      ],
+      "description": "+2 to armour save (counts as shield)"
+    },
+    {
+      "id": "enchanted_shield",
+      "name": "Enchanted Shield",
+      "points": 15,
+      "effects": [
+        { "type": "armour_save_bonus", "value": 2 },
+        { "type": "shield", "value": true }
+      ],
+      "description": "+2 to armour save (counts as shield)"
+    },
+    {
+      "id": "dragonhelm",
+      "name": "Dragonhelm",
+      "points": 10,
+      "effects": [
+        { "type": "armour_save_bonus", "value": 1 },
+        { "type": "ward_save_fire", "value": 2 }
+      ],
+      "description": "+1 save, 2+ ward vs Flaming Attacks"
+    },
+    {
+      "id": "spellshield",
+      "name": "Spellshield",
+      "points": 20,
+      "effects": [
+        { "type": "armour_save_bonus", "value": 1 },
+        { "type": "magic_resistance", "value": 1 },
+        { "type": "shield", "value": true }
+      ],
+      "description": "+1 save, Magic Resistance (1)"
+    },
+    {
+      "id": "charmed_shield",
+      "name": "Charmed Shield",
+      "points": 5,
+      "effects": [
+        { "type": "ignore_first_hit", "value": true, "one_use": true },
+        { "type": "shield", "value": true }
+      ],
+      "description": "One use, first hit is ignored"
+    },
+    {
+      "id": "gamblers_armour",
+      "name": "Gambler's Armour",
+      "points": 15,
+      "effects": [
+        { "type": "armour_save", "value": 5 },
+        { "type": "ward_save", "value": 6 }
+      ],
+      "description": "5+ armour save, 6+ ward save"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "category": "magic_standards",
+  "items": [
+    {
+      "id": "war_banner",
+      "name": "War Banner",
+      "points": 25,
+      "effects": [
+        { "type": "combat_resolution", "value": 1 }
+      ],
+      "description": "+1 Combat Resolution"
+    },
+    {
+      "id": "razor_standard",
+      "name": "Razor Standard",
+      "points": 30,
+      "effects": [
+        { "type": "armour_bane", "value": 1 }
+      ],
+      "description": "Unit has Armour Bane (1)"
+    },
+    {
+      "id": "banner_of_swiftness",
+      "name": "Banner of Swiftness",
+      "points": 15,
+      "effects": [
+        { "type": "movement", "value": 1 }
+      ],
+      "description": "+1 Movement"
+    },
+    {
+      "id": "rampagers_standard",
+      "name": "Rampager's Standard",
+      "points": 25,
+      "effects": [
+        { "type": "reroll_charge", "value": true }
+      ],
+      "description": "Reroll charge distance"
+    },
+    {
+      "id": "banner_of_discipline",
+      "name": "Banner of Discipline",
+      "points": 15,
+      "effects": [
+        { "type": "leadership", "value": 1 }
+      ],
+      "description": "+1 Leadership"
+    },
+    {
+      "id": "gleaming_pennant",
+      "name": "Gleaming Pennant",
+      "points": 15,
+      "effects": [
+        { "type": "reroll_panic", "value": true, "one_use": true }
+      ],
+      "description": "One use, reroll failed Panic test"
+    },
+    {
+      "id": "banner_of_eternal_flame",
+      "name": "Banner of Eternal Flame",
+      "points": 10,
+      "effects": [
+        { "type": "special_rule_grant", "value": "flaming_attacks" }
+      ],
+      "description": "Unit has Flaming Attacks"
+    },
+    {
+      "id": "standard_of_discipline",
+      "name": "Standard of Discipline",
+      "points": 25,
+      "effects": [
+        { "type": "leadership", "value": 1 },
+        { "type": "cannot_use_general_ld", "value": true }
+      ],
+      "description": "+1 Ld, cannot use General's Ld"
+    },
+    {
+      "id": "ranger_standard",
+      "name": "Ranger's Standard",
+      "points": 25,
+      "effects": [
+        { "type": "special_rule_grant", "value": "strider" }
+      ],
+      "description": "Unit has Strider"
+    },
+    {
+      "id": "blasted_standard",
+      "name": "Blasted Standard",
+      "points": 35,
+      "effects": [
+        { "type": "ward_save_shooting", "value": 5 }
+      ],
+      "description": "5+ Ward save vs shooting"
+    },
+    {
+      "id": "banner_of_might",
+      "name": "Banner of Might",
+      "points": 25,
+      "effects": [
+        { "type": "strength_first_round", "value": 1 }
+      ],
+      "description": "+1 Strength in first round of combat"
+    },
+    {
+      "id": "banner_of_iron_resolve",
+      "name": "Banner of Iron Resolve",
+      "points": 25,
+      "effects": [
+        { "type": "stubborn_first_round", "value": true }
+      ],
+      "description": "Stubborn in first round of combat"
+    },
+    {
+      "id": "lichbone_pennant",
+      "name": "Lichbone Pennant",
+      "points": 15,
+      "effects": [
+        { "type": "magic_resistance", "value": 1 }
+      ],
+      "description": "Magic Resistance (1)"
+    },
+    {
+      "id": "scarecrow_banner",
+      "name": "Scarecrow Banner",
+      "points": 15,
+      "effects": [
+        { "type": "fear_vs_flying", "value": true }
+      ],
+      "description": "Causes Fear to models with Fly"
+    }
+  ]
+}

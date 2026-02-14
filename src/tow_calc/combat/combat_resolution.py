@@ -79,6 +79,10 @@ def calculate_combat_resolution(
     elif not is_attacker and defender_us > attacker_us:
         cr.outnumber = 1
 
+    # Magic item bonuses (e.g., War Banner +1 CR)
+    if hasattr(unit, 'cr_bonus') and unit.cr_bonus:
+        cr.magic_items = unit.cr_bonus
+
     return cr
 
 
@@ -132,6 +136,8 @@ def describe_combat_resolution(cr: CombatResolution, unit_name: str) -> str:
         parts.append("+1 charge")
     if cr.outnumber > 0:
         parts.append("+1 outnumber")
+    if cr.magic_items > 0:
+        parts.append(f"+{cr.magic_items} magic items")
 
     if not parts:
         return f"{unit_name}: 0 CR"

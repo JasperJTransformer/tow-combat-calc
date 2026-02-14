@@ -125,6 +125,15 @@ class CombatUnit(BaseModel):
     armour_save_modifier: int = 0
     ward_save_override: Optional[int] = None
 
+    # Magic item effects
+    cr_bonus: int = 0  # Combat resolution bonus (e.g., War Banner)
+    armour_bane: int = 0  # Armour Bane value
+    no_armour_saves: bool = False  # No armour saves allowed (Obsidian Blade)
+    reroll_armour_saves: bool = False  # Reroll failed armour saves (Dawnstone)
+    enemy_reroll_wounds: bool = False  # Enemy rerolls successful wounds (Trickster's Helm)
+    enemy_ws_penalty: int = 0  # Penalty to enemy WS (Glittering Scales)
+    reduce_enemy_attacks: int = 0  # Reduce enemy attacks (Warrior's Bane)
+
     @property
     def total_unit_strength(self) -> int:
         """Total unit strength of the unit."""

@@ -178,3 +178,21 @@ class TestOutnumber:
 
         cr = calculate_combat_resolution(attacker, wounds_dealt=0, context=context)
         assert cr.outnumber == 0
+
+
+class TestMagicItems:
+    """Test magic item CR bonuses."""
+
+    def test_war_banner_cr_bonus(self):
+        """War Banner adds +1 CR."""
+        attacker = make_unit("Banner Bearer", has_standard=True)
+        # Simulate applying War Banner effect
+        attacker.cr_bonus = 1
+
+        defender = make_unit("Defender")
+        context = CombatContext(attacker=attacker, defender=defender)
+
+        cr = calculate_combat_resolution(attacker, wounds_dealt=0, context=context)
+        assert cr.magic_items == 1
+        assert cr.standard == 1  # Normal standard bonus
+        assert cr.total >= 2  # At least standard + magic item

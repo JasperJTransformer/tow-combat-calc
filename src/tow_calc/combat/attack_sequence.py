@@ -7,6 +7,17 @@ from ..core.tables import (
     HIT_PROBABILITY, WOUND_PROBABILITY, SAVE_PROBABILITY
 )
 from ..core.dice import d6_probability, d6_probability_with_reroll
+
+# Import for save calculations with rerolls
+SAVE_REROLL_PROBABILITY = {
+    1: 1.0,   # Auto-pass (but doesn't exist in game)
+    2: 1.0 - (1/6) * (1/6),  # 5/6 + 1/6 * 5/6 = 35/36
+    3: 1.0 - (2/6) * (2/6),  # 4/6 + 2/6 * 4/6 = 32/36
+    4: 1.0 - (3/6) * (3/6),  # 3/6 + 3/6 * 3/6 = 27/36 = 0.75
+    5: 1.0 - (4/6) * (4/6),  # 2/6 + 4/6 * 2/6 = 20/36
+    6: 1.0 - (5/6) * (5/6),  # 1/6 + 5/6 * 1/6 = 11/36
+    7: 0.0,  # No save
+}
 from ..models.profile import CombatUnit
 from ..models.combat_state import AttackResult
 
@@ -94,7 +105,15 @@ def calculate_wound_probability(attacker: CombatUnit, defender: CombatUnit) -> f
     toughness = defender.effective_toughness
 
     to_wound_roll = to_wound(strength, toughness)
-    return WOUND_PROBABILITY.get(to_wound_roll, 0.0)
+    base_prob = WOUND_PROBABILITY.get(to_wound_roll, 0.0)
+
+    # Check for enemy reroll wounds (e.g., Trickster's Helm)
+    # If defender has this, attacker must reroll successful wounds
+    if hasattr(defender, 'enemy_reroll_wounds') and defender.enemy_reroll_wounds:
+        # P(wound after reroll) = P(wound) * P(wound) = base_prob^2
+        return base_prob * base_prob
+
+    return base_prob
 
 
 def calculate_save_probability(attacker: CombatUnit, defender: CombatUnit) -> float:
@@ -107,12 +126,18 @@ def calculate_save_probability(attacker: CombatUnit, defender: CombatUnit) -> fl
     Returns:
         Save probability (0.0 to 1.0)
     """
+    # Check for no armour saves allowed (e.g., Obsidian Blade)
+    if hasattr(attacker, 'no_armour_saves') and attacker.no_armour_saves:
+        return 0.0
+
     base_save = defender.effective_armour_save
     if base_save is None:
         return 0.0
 
-    # Calculate armour bane from attacker
-    armour_bane = 0
+    # Calculate armour bane from magic items first
+    armour_bane = getattr(attacker, 'armour_bane', 0)
+
+    # Then check special rules for additional armour bane
     for rule in attacker.profile.special_rules:
         rule_lower = rule.lower()
         if "armour_bane" in rule_lower or "armour bane" in rule_lower:
@@ -120,13 +145,17 @@ def calculate_save_probability(attacker: CombatUnit, defender: CombatUnit) -> fl
             import re
             match = re.search(r'\((\d+)\)', rule)
             if match:
-                armour_bane = int(match.group(1))
+                armour_bane += int(match.group(1))
             else:
-                armour_bane = 1
+                armour_bane += 1
 
     modified_save = modified_armour_save(
         base_save, attacker.effective_strength, armour_bane
     )
+
+    # Check for reroll armour saves (e.g., Dawnstone)
+    if hasattr(defender, 'reroll_armour_saves') and defender.reroll_armour_saves:
+        return SAVE_REROLL_PROBABILITY.get(modified_save, 0.0)
 
     return SAVE_PROBABILITY.get(modified_save, 0.0)
 

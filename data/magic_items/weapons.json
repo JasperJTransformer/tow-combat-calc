@@ -1,0 +1,171 @@
+{
+  "category": "magic_weapons",
+  "items": [
+    {
+      "id": "ogre_blade",
+      "name": "Ogre Blade",
+      "points": 50,
+      "effects": [
+        { "type": "strength", "value": 2 }
+      ],
+      "description": "+2 Strength"
+    },
+    {
+      "id": "sword_of_bloodshed",
+      "name": "Sword of Bloodshed",
+      "points": 50,
+      "effects": [
+        { "type": "attacks", "value": 3 }
+      ],
+      "description": "+3 Attacks"
+    },
+    {
+      "id": "sword_of_might",
+      "name": "Sword of Might",
+      "points": 20,
+      "effects": [
+        { "type": "strength", "value": 1 }
+      ],
+      "description": "+1 Strength"
+    },
+    {
+      "id": "sword_of_striking",
+      "name": "Sword of Striking",
+      "points": 20,
+      "effects": [
+        { "type": "weapon_skill", "value": 1 }
+      ],
+      "description": "+1 WS"
+    },
+    {
+      "id": "sword_of_battle",
+      "name": "Sword of Battle",
+      "points": 20,
+      "effects": [
+        { "type": "attacks", "value": 1 }
+      ],
+      "description": "+1 Attack"
+    },
+    {
+      "id": "berserker_sword",
+      "name": "Berserker Sword",
+      "points": 35,
+      "effects": [
+        { "type": "special_rule_grant", "value": "frenzy" },
+        { "type": "frenzy_permanent", "value": true }
+      ],
+      "description": "Frenzy (cannot be lost)"
+    },
+    {
+      "id": "sword_of_anti_heroes",
+      "name": "Sword of Anti-Heroes",
+      "points": 25,
+      "effects": [
+        { "type": "strength_vs_characters", "value": 1 },
+        { "type": "attacks_vs_characters", "value": 1 }
+      ],
+      "description": "+1 S and +1 A for each enemy character in base contact"
+    },
+    {
+      "id": "spellthieving_sword",
+      "name": "Spellthieving Sword",
+      "points": 25,
+      "effects": [
+        { "type": "steal_spell_on_wound", "value": true }
+      ],
+      "description": "Wizard wounded loses a random spell"
+    },
+    {
+      "id": "sword_of_swift_slaying",
+      "name": "Sword of Swift Slaying",
+      "points": 25,
+      "effects": [
+        { "type": "special_rule_grant", "value": "always_strikes_first" }
+      ],
+      "description": "Always Strikes First"
+    },
+    {
+      "id": "obsidian_blade",
+      "name": "Obsidian Blade",
+      "points": 45,
+      "effects": [
+        { "type": "no_armour_saves", "value": true }
+      ],
+      "description": "No armour saves allowed"
+    },
+    {
+      "id": "giant_blade",
+      "name": "Giant Blade",
+      "points": 50,
+      "effects": [
+        { "type": "strength", "value": 3 },
+        { "type": "requires_two_hands", "value": true }
+      ],
+      "description": "+3 Strength, Requires Two Hands"
+    },
+    {
+      "id": "sword_of_strife",
+      "name": "Sword of Strife",
+      "points": 35,
+      "effects": [
+        { "type": "attacks", "value": 2 }
+      ],
+      "description": "+2 Attacks"
+    },
+    {
+      "id": "fencers_blades",
+      "name": "Fencer's Blades",
+      "points": 30,
+      "effects": [
+        { "type": "weapon_skill", "value": 3 },
+        { "type": "paired_weapons", "value": true }
+      ],
+      "description": "+3 WS, counts as paired weapons"
+    },
+    {
+      "id": "warriors_bane",
+      "name": "Warrior's Bane",
+      "points": 25,
+      "effects": [
+        { "type": "reduce_enemy_attacks", "value": 1 }
+      ],
+      "description": "Enemy in base contact has -1 Attack (min 1)"
+    },
+    {
+      "id": "biting_blade",
+      "name": "Biting Blade",
+      "points": 15,
+      "effects": [
+        { "type": "armour_bane", "value": 1 }
+      ],
+      "description": "Armour Bane (1)"
+    },
+    {
+      "id": "relic_sword",
+      "name": "Relic Sword",
+      "points": 20,
+      "effects": [
+        { "type": "to_wound_cap", "value": 5 }
+      ],
+      "description": "Always wounds on 5+ or better"
+    },
+    {
+      "id": "blade_of_slicing",
+      "name": "Blade of Slicing",
+      "points": 25,
+      "effects": [
+        { "type": "armour_bane", "value": 2 }
+      ],
+      "description": "Armour Bane (2)"
+    },
+    {
+      "id": "gold_sigil_sword",
+      "name": "Gold Sigil Sword",
+      "points": 30,
+      "effects": [
+        { "type": "initiative", "value": 10, "set": true }
+      ],
+      "description": "Initiative 10"
+    }
+  ]
+}

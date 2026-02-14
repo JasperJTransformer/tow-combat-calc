@@ -1,0 +1,113 @@
+{
+  "category": "talismans",
+  "items": [
+    {
+      "id": "talisman_of_preservation",
+      "name": "Talisman of Preservation",
+      "points": 45,
+      "effects": [
+        { "type": "ward_save", "value": 4 }
+      ],
+      "description": "4+ ward save"
+    },
+    {
+      "id": "obsidian_lodestone",
+      "name": "Obsidian Lodestone",
+      "points": 40,
+      "effects": [
+        { "type": "magic_resistance", "value": 3 }
+      ],
+      "description": "Magic Resistance (3)"
+    },
+    {
+      "id": "talisman_of_endurance",
+      "name": "Talisman of Endurance",
+      "points": 25,
+      "effects": [
+        { "type": "ward_save", "value": 5 }
+      ],
+      "description": "5+ ward save"
+    },
+    {
+      "id": "obsidian_amulet",
+      "name": "Obsidian Amulet",
+      "points": 25,
+      "effects": [
+        { "type": "magic_resistance", "value": 2 }
+      ],
+      "description": "Magic Resistance (2)"
+    },
+    {
+      "id": "dawnstone",
+      "name": "Dawnstone",
+      "points": 25,
+      "effects": [
+        { "type": "reroll_armour_saves", "value": true }
+      ],
+      "description": "Reroll failed armour saves"
+    },
+    {
+      "id": "opal_amulet",
+      "name": "Opal Amulet",
+      "points": 20,
+      "effects": [
+        { "type": "ward_save", "value": 4, "one_use": true }
+      ],
+      "description": "One use, 4+ ward save for one phase"
+    },
+    {
+      "id": "obsidian_trinket",
+      "name": "Obsidian Trinket",
+      "points": 15,
+      "effects": [
+        { "type": "magic_resistance", "value": 1 }
+      ],
+      "description": "Magic Resistance (1)"
+    },
+    {
+      "id": "talisman_of_protection",
+      "name": "Talisman of Protection",
+      "points": 15,
+      "effects": [
+        { "type": "ward_save", "value": 6 }
+      ],
+      "description": "6+ ward save"
+    },
+    {
+      "id": "seed_of_rebirth",
+      "name": "Seed of Rebirth",
+      "points": 20,
+      "effects": [
+        { "type": "regeneration", "value": 6 }
+      ],
+      "description": "Regeneration (6+)"
+    },
+    {
+      "id": "dragonbane_gem",
+      "name": "Dragonbane Gem",
+      "points": 5,
+      "effects": [
+        { "type": "ward_save_fire", "value": 2 }
+      ],
+      "description": "2+ ward save vs Flaming Attacks"
+    },
+    {
+      "id": "luckstone",
+      "name": "Luckstone",
+      "points": 10,
+      "effects": [
+        { "type": "reroll_armour_save", "value": true, "one_use": true }
+      ],
+      "description": "One use, reroll a failed armour save"
+    },
+    {
+      "id": "pidgeon_plucker_pendant",
+      "name": "Pigeon Plucker Pendant",
+      "points": 15,
+      "effects": [
+        { "type": "ward_save_flying", "value": 5 }
+      ],
+      "description": "5+ ward save vs models with Fly"
+    }
+  ]
+}

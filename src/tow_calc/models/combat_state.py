@@ -95,6 +95,7 @@ class CombatResolution(BaseModel):
     charge: int = 0
     overkill: int = 0
     outnumber: int = 0
+    magic_items: int = 0  # Bonus from magic items like War Banner
 
     @property
     def total(self) -> int:
@@ -102,7 +103,7 @@ class CombatResolution(BaseModel):
         return (self.wounds + self.rank_bonus + self.standard +
                 self.battle_standard + self.flank + self.rear +
                 self.high_ground + self.charge + self.overkill +
-                self.outnumber)
+                self.outnumber + self.magic_items)
 
 
 __all__ = [
