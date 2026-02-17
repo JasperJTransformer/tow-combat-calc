@@ -10,6 +10,7 @@ from .combat_flow import interactive_combat
 from .formatters import format_unit_profile, format_spell_list
 from ..data.loader import get_loader, get_unit
 from ..magic.spell_effects import list_spells_by_lore, SPELLS
+from ..magic.items import list_items, get_item, apply_item_effects, ItemCategory
 
 app = typer.Typer(
     name="tow-calc",
@@ -26,10 +27,19 @@ def combat(
     attacker_count: int = typer.Option(10, "--attacker-count", help="Number of attacker models"),
     defender_count: int = typer.Option(10, "--defender-count", help="Number of defender models"),
     charging: bool = typer.Option(False, "-c", "--charging", help="Attacker is charging"),
+    attacker_items: Optional[str] = typer.Option(None, "--attacker-items", "-ai",
+        help="Comma-separated magic item IDs for attacker"),
+    defender_items: Optional[str] = typer.Option(None, "--defender-items", "-di",
+        help="Comma-separated magic item IDs for defender"),
 ):
     """Calculate combat outcome between two units.
 
     If no units specified, runs interactive mode.
+
+    Example with magic items:
+        tow-calc combat -a high_elves.swordmasters -d empire.greatswords \\
+            --attacker-items war_banner,banner_of_eternal_flame \\
+            --defender-items dawnstone
     """
     if attacker and defender:
         # Quick calculation mode
@@ -52,11 +62,38 @@ def combat(
             model_count=attacker_count,
             is_charging=charging,
             charge_distance=3 if charging else 0,
+            has_standard=True if attacker_items and any(
+                "banner" in i or "standard" in i for i in attacker_items.split(",")
+            ) else False,
         )
         defender_unit = CombatUnit(
             profile=defender_profile,
             model_count=defender_count,
+            has_standard=True if defender_items and any(
+                "banner" in i or "standard" in i for i in defender_items.split(",")
+            ) else False,
         )
+
+        # Apply magic items
+        if attacker_items:
+            for item_id in attacker_items.split(","):
+                item_id = item_id.strip()
+                item = get_item(item_id)
+                if item:
+                    apply_item_effects(attacker_unit, item_id)
+                    console.print(f"[cyan]Applied {item.name} to attacker[/cyan]")
+                else:
+                    console.print(f"[yellow]Unknown item: {item_id}[/yellow]")
+
+        if defender_items:
+            for item_id in defender_items.split(","):
+                item_id = item_id.strip()
+                item = get_item(item_id)
+                if item:
+                    apply_item_effects(defender_unit, item_id)
+                    console.print(f"[cyan]Applied {item.name} to defender[/cyan]")
+                else:
+                    console.print(f"[yellow]Unknown item: {item_id}[/yellow]")
 
         context = CombatContext(attacker=attacker_unit, defender=defender_unit)
         result = simulate_combat_round(context)
@@ -195,6 +232,75 @@ def calc(
 
     console.print(table)
     console.print(f"\n[bold]Expected wounds from {attacks} attack(s): {expected:.2f}[/bold]")
+
+
+@app.command("list-items")
+def list_magic_items(
+    category: Optional[str] = typer.Option(None, "-c", "--category",
+        help="Filter by category (weapons, armour, talismans, banners)"),
+    search: Optional[str] = typer.Option(None, "-s", "--search", help="Search by name"),
+):
+    """List available magic items.
+
+    Categories: weapons, armour, talismans, banners
+    """
+    from ..magic.items import search_items
+
+    category_map = {
+        "weapons": ItemCategory.MAGIC_WEAPON,
+        "armour": ItemCategory.MAGIC_ARMOUR,
+        "talismans": ItemCategory.TALISMAN,
+        "banners": ItemCategory.MAGIC_STANDARD,
+        "standards": ItemCategory.MAGIC_STANDARD,
+        "enchanted": ItemCategory.ENCHANTED_ITEM,
+        "arcane": ItemCategory.ARCANE_ITEM,
+    }
+
+    if search:
+        items = search_items(search)
+    elif category:
+        cat = category_map.get(category.lower())
+        if not cat:
+            console.print(f"[red]Unknown category: {category}[/red]")
+            console.print("Valid categories: weapons, armour, talismans, banners")
+            raise typer.Exit(1)
+        items = list_items(cat)
+    else:
+        items = list_items()
+
+    if not items:
+        console.print("[yellow]No items found[/yellow]")
+        return
+
+    table = Table(title=f"Magic Items{f' - {category}' if category else ''}")
+    table.add_column("ID", style="cyan")
+    table.add_column("Name", style="green")
+    table.add_column("Category")
+    table.add_column("Pts", justify="right")
+    table.add_column("Description")
+
+    # Sort by category then name
+    items.sort(key=lambda x: (x.category.value, x.name))
+
+    for item in items:
+        cat_display = {
+            ItemCategory.MAGIC_WEAPON: "Weapon",
+            ItemCategory.MAGIC_ARMOUR: "Armour",
+            ItemCategory.TALISMAN: "Talisman",
+            ItemCategory.MAGIC_STANDARD: "Banner",
+            ItemCategory.ENCHANTED_ITEM: "Enchanted",
+            ItemCategory.ARCANE_ITEM: "Arcane",
+        }.get(item.category, item.category.value)
+
+        table.add_row(
+            item.id,
+            item.name,
+            cat_display,
+            str(item.points),
+            item.description[:40] + "..." if len(item.description) > 40 else item.description,
+        )
+
+    console.print(table)
 
 
 @app.command()
